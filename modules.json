@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": "logo-ust.png"
       },
       "data": [],
       "veri": {
@@ -2140,7 +2141,7 @@
         "kartBg": "var(--mx-site-surface, #ffffff)",
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "#ffffff",
-        "yildiz": "#f59e0b",
+        "yildiz": "color-mix(in srgb, var(--mx-color-warning, #d97706) 65%, var(--mx-site-text, #1b1b1b))",
         "ust": {
           "tr": "Yorumlar",
           "en": "Reviews",
