@@ -1759,7 +1759,7 @@
       "name": "Değer İki Ton — üst yarısı renkli bölünmüş kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2021,8 +2021,8 @@
       "name": "Ekip Portre Ray — koyu zeminde kaydırılan uzun portreler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-text, #111318)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2153,50 +2153,72 @@
           "ar": "ماذا يقول عملاؤنا؟"
         },
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Yorumlar",
+          "en": "Reviews",
+          "ar": "التقييمات"
+        },
+        "title": {
+          "tr": "Mükelleflerimiz ne diyor?",
+          "en": "What our clients say",
+          "ar": "ماذا يقول عملاؤنا؟"
+        },
+        "description": {
+          "tr": "Kurgusal demo yorumlar.",
+          "en": "Fictional demo reviews.",
+          "ar": "تقييمات تجريبية افتراضية."
+        }
       },
       "data": [
         {
-          "alinti": {
-            "tr": "Beyannameler vadesinden önce hazır oluyor; açıklamalar anlaşılır.",
-            "en": "Returns are ready before their deadlines and the explanations are clear.",
-            "ar": "الإقرارات جاهزة قبل مواعيدها والشروحات واضحة."
-          },
-          "ad": "C. Yılmaz.",
-          "unvan": {
+          "name": "C. Yılmaz.",
+          "role": {
             "tr": "Şirket sahibi",
             "en": "Company owner",
             "ar": "صاحب شركة"
           },
-          "puan": 5
+          "rating": 5,
+          "img": "",
+          "text": {
+            "tr": "Beyannameler vadesinden önce hazır oluyor; açıklamalar anlaşılır.",
+            "en": "Returns are ready before their deadlines and the explanations are clear.",
+            "ar": "الإقرارات جاهزة قبل مواعيدها والشروحات واضحة."
+          }
         },
         {
-          "alinti": {
-            "tr": "Belgelerimi telefondan gönderiyorum; eksik olanı önceden söylüyorlar.",
-            "en": "I send my documents from my phone and they tell me in advance what is missing.",
-            "ar": "أرسل مستنداتي من الهاتف ويخبرونني مسبقًا بما ينقص."
-          },
-          "ad": "V. Aksoy.",
-          "unvan": {
+          "name": "V. Aksoy.",
+          "role": {
             "tr": "Serbest meslek",
             "en": "Freelancer",
             "ar": "صاحب مهنة حرة"
           },
-          "puan": 5
+          "rating": 5,
+          "img": "",
+          "text": {
+            "tr": "Belgelerimi telefondan gönderiyorum; eksik olanı önceden söylüyorlar.",
+            "en": "I send my documents from my phone and they tell me in advance what is missing.",
+            "ar": "أرسل مستنداتي من الهاتف ويخبرونني مسبقًا بما ينقص."
+          }
         },
         {
-          "alinti": {
-            "tr": "Dönem raporu sade; neye ne kadar ödediğimi görebiliyorum.",
-            "en": "The period report is simple; I can see what I paid for what.",
-            "ar": "تقرير الفترة بسيط؛ أستطيع أن أرى ما دفعته ولماذا."
-          },
-          "ad": "E. Sarı.",
-          "unvan": {
+          "name": "E. Sarı.",
+          "role": {
             "tr": "Esnaf",
             "en": "Shopkeeper",
             "ar": "صاحب محل"
           },
-          "puan": 4
+          "rating": 4,
+          "img": "",
+          "text": {
+            "tr": "Dönem raporu sade; neye ne kadar ödediğimi görebiliyorum.",
+            "en": "The period report is simple; I can see what I paid for what.",
+            "ar": "تقرير الفترة بسيط؛ أستطيع أن أرى ما دفعته ولماذا."
+          }
         }
       ],
       "category": "testimonial",
@@ -2880,7 +2902,7 @@
       "local": "body",
       "desing": {
         "img": "hukuk-masa-detay.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Eksen Finans",
@@ -3132,7 +3154,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Mevcut durumunuzu yazın; ilk görüşmede yol haritasını birlikte çıkaralım. Bu demo sitede veri saklanmaz.",
+          "en": "Describe where you are and we will draw up a roadmap together at the first meeting. No data is stored on this demo site.",
+          "ar": "اكتب لنا وضعك الحالي ونضع خارطة الطريق معًا في الاجتماع الأول. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420220101",
